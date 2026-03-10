@@ -18,8 +18,8 @@ def smiles_passing_tice_insecticides() -> list[str]:
 def smiles_failing_tice_insecticides() -> list[str]:
     return [
         "CNc1nc(N)c([N+](=O)[O-])c(NCCO)n1",
-        "CCC(C)n1c(O)c(C(c2ccccn2)c2c(O)n(C(C)CC)c(=S)[nH]c2=O)c(=O)[nH]c1=S",
-        "Cn1c(=O)c2c(nc(CN3CCOCC3)n2CCN2CCOCC2)n(C)c1=O",
+        "OC(CO)C(O)C(O)C(O)CO",
+        "NC(=O)c1cc(N)ccc1N",
     ]
 
 
